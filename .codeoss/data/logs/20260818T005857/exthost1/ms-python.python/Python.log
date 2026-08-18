@@ -1,0 +1,33 @@
+2026-08-18 00:59:19.462 [warning] Dir "/home/student_04_1022b556ad08/.pixi/envs" is not watchable (directory does not exist)
+2026-08-18 00:59:20.022 [info] Starting Environment refresh
+2026-08-18 00:59:20.022 [info] Searching for interpreters in posix paths locator
+2026-08-18 00:59:20.038 [info] Searching for pyenv environments
+2026-08-18 00:59:20.038 [info] Searching for conda environments
+2026-08-18 00:59:20.039 [info] Searching for global virtual environments
+2026-08-18 00:59:20.039 [info] Searching for custom virtual environments
+2026-08-18 00:59:20.172 [info] Skipping ActivatedEnv Detection:  process.env.VSCODE_CLI !== '1'
+2026-08-18 00:59:20.175 [info] Skipping ActivatedEnv Detection:  process.env.VSCODE_CLI !== '1'
+2026-08-18 00:59:20.191 [info] pyenv is not installed
+2026-08-18 00:59:20.191 [info] Finished searching for pyenv environments: 167 milliseconds
+2026-08-18 00:59:20.195 [info] Finished searching for custom virtual envs: 168 milliseconds
+2026-08-18 00:59:20.252 [info] > conda info --json
+2026-08-18 00:59:20.285 [info] > hatch env show --json
+2026-08-18 00:59:20.286 [info] cwd: .
+2026-08-18 00:59:20.377 [info] > pyenv which python
+2026-08-18 00:59:20.378 [info] cwd: .
+2026-08-18 00:59:20.378 [info] Finished searching for global virtual envs: 353 milliseconds
+2026-08-18 00:59:20.396 [info] Found: /bin/python --> /bin/python3.12
+2026-08-18 00:59:20.401 [info] Found: /bin/python3 --> /bin/python3.12
+2026-08-18 00:59:20.403 [info] Found: /bin/python3.12 --> /bin/python3.12
+2026-08-18 00:59:20.626 [info] Found: /usr/bin/python --> /usr/bin/python3.12
+2026-08-18 00:59:20.666 [info] Found: /usr/bin/python3 --> /usr/bin/python3.12
+2026-08-18 00:59:20.667 [info] Found: /usr/bin/python3.12 --> /usr/bin/python3.12
+2026-08-18 00:59:20.783 [info] Finished searching for interpreters in posix paths locator: 749 milliseconds
+2026-08-18 00:59:20.783 [info] > /bin/python -I /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/get_output_via_markers.py /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/interpreterInfo.py
+2026-08-18 00:59:20.865 [info] > /usr/bin/python -I /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/get_output_via_markers.py /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/interpreterInfo.py
+2026-08-18 00:59:20.865 [info] Environments refresh paths discovered (event): 847 milliseconds
+2026-08-18 00:59:20.865 [info] Environments refresh paths discovered: 847 milliseconds
+2026-08-18 00:59:21.138 [info] Environments refresh finished (event): 1119 milliseconds
+2026-08-18 00:59:21.189 [info] Environment refresh took 1166 milliseconds
+2026-08-18 00:59:21.213 [info] Python interpreter path: /bin/python
+2026-08-18 00:59:27.468 [info] Starting Jedi language server for student_04_1022b556ad08.
